@@ -9,13 +9,33 @@ description: >-
   Starter templates (humanoid + quadruped pets) paired with 100% clean-room CC0 2-Bone IK
   greyscale mannequins, an Agent-Adaptive Parametric Quadruped CLI compiler, native-pitch
   lossless virtual-grid extraction, auto-mirroring sprite sheet assembly, and game-engine
-  import parameters.
+  import parameters. Also the entry to its three sister skills in `skills/`: whole living
+  isometric pixel scenes, single props / plants / small animals, and paper-doll clothes as
+  layers (做场景、做道具、纸娃娃换装).
 ---
 
-# Nano Banana 3 Pixel Character Craft V3 (`nb3-pixel-character-craft`)
+# Nano Banana 3 Pixel Character Craft V3.1 (`nb3-pixel-character-craft`)
 
 **Pick a Studio Style Starter (Human or Quadruped Pet) → Restyle it in Nano Banana 3 → Stamp onto CC0 `iso8` / `topdown4` / `side2` / `quad_iso8` 2-Bone IK Mannequins (with live Agent-Adaptive Anatomy Sliders!) → Extract & Auto-Assemble a game-ready sprite sheet.**
 
+## 🧭 Which Skill? One Clone = Four Skills
+
+This file is the **character skill**. The same folder holds three sister skills. **Look here FIRST, open the one that fits, and then work by its rules:**
+
+| The user wants… | Read |
+|---|---|
+| a person, a four-legged pet, a walk / run / idle / action sheet · 角色、宠物、走路动作 | **this file** |
+| a **whole place**: room, street, harbour, map, greybox → pixels, morning / sunset / night, moving water, ground to walk on · 场景、地图、灯光、动起来 | [`skills/nb3-pixel-scene-craft/SKILL.md`](./skills/nb3-pixel-scene-craft/SKILL.md) |
+| **one thing**: prop, furniture, food, plant, bird, fish, crab, a painted sheet cut into sprites, a sprite that is blurred or has pink rims · 道具、家具、植物、小动物、抠图 | [`skills/nb3-pixel-prop-craft/SKILL.md`](./skills/nb3-pixel-prop-craft/SKILL.md) |
+| **clothes to change**: one body for a whole cast, outfits, hair and hats as layers · 纸娃娃、换装、衣服图层 | [`skills/nb3-pixel-paperdoll-craft/SKILL.md`](./skills/nb3-pixel-paperdoll-craft/SKILL.md) |
+
+Every sister folder is complete by itself and may be copied alone. Inside a sister skill all paths start in that skill's own folder.
+
+---
+
+- **What's New in V3.1 (`v3.1.0`)**:
+  - **🏠 One home for all pixel skills**: scenes, props and paper dolls moved in next door (table above). Nothing of the character skill was moved or renamed, `git pull` is enough.
+  - **🫀 [Living Motion Guide](./references/living-motion-guide.md)**: what happens after the sheet. Exact walk and run speeds of every archetype, breathing and blinking, how to sit on a chair, actions as *poses × rhythm × a thing in the hand*, small creatures without a rig, and the mistakes only the eye finds.
 - **What's New in V3 (`v3.0.0`)**:
   - **🐾 Non-Human Parametric 8-Direction Quadruped Suite (`quad_iso8` / `quad_pet_64`)**: 100% clean-room CC0 **True 4-Leg 2-Bone IK** gait engine (`RR → RF → LR → LF` 4-beat lateral walk with straight weight-bearing front stance + forward-bent lifting front wrist `>`, smooth digitigrade hind extension, `0.00px` horizontal head/eye wobble, plus playful bounding gallop `run` & wagging-tail `idle`!) — **5 canonical NB3 calls (`S, SE, E, NE, N`) + 3 auto-mirrored (`NW, W, SW`) = 37.5% cost saved!**
   - **🎛️ Agent-Adaptive Parametric Anatomy Compiler (`tools/build_quad_mannequins.py`)**: Ships **4 bundled species presets** (`cat_chibi`, `dog_shiba`, `teacup_piggy`, `fox_spirit` → 12 new CC0 sheets / 768 frames, `0` clips) **AND** lets the Agent tune 7 live sliders (`--head-scale`, `--body-length`, `--body-chub`, `--leg-length`, `--muzzle-scale`, `--ear-scale`, `--tail-scale`) in 1 second to custom-fit **ANY** 4-legged creature (corgis, lop bunnies, teacup piggies, munchkin cats, spirit deer!) so cats never look like dogs and pet piggies never look like farm pigs!
@@ -190,3 +210,15 @@ cd <SKILL_DIR> && python3 -m http.server 8899
 # Open http://127.0.0.1:8899/viewer/
 ```
 - Regenerate or customize mannequins procedurally via `<SKILL_DIR>/tools/build_mannequin_library.py` (`iso8`/`topdown4`), `<SKILL_DIR>/tools/build_side2_mannequins.py` (`side2`), and **`<SKILL_DIR>/tools/build_quad_mannequins.py` (`quad_iso8` + live Agent-Adaptive Anatomy Sliders)**.
+
+---
+
+## 6. After the Sheet: Make Somebody Live (V3.1)
+
+A clean sheet that loops without a rest looks like a machine. Before you hand over a character for a game, read [living-motion-guide.md](./references/living-motion-guide.md) and settle these five points with it:
+
+1. **Speed and FPS belong together**: the exact speed of the planted foot is in the guide's table, a player character may go about 2.5 times as fast.
+2. **Standing still**: the block of head, chest and arms breathes `1px` in `3.4s`, a blink of `0.13s` every `4.3s`, a start time of its own for every NPC. Standing picture = `f2` of the walk.
+3. **Sitting**: laid on the cushion by its **seat row**, never by `foot_y`.
+4. **Actions**: hold the quiet pose for `2–4s`, move once, rest again.
+5. **Look at every row at 3×** before you call it finished: a front row whose last frames show the back is the most frequent mistake, and no QC number finds it.
