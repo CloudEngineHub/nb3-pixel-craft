@@ -3,7 +3,7 @@ name: nb3-pixel-character-craft
 description: >-
   Use this skill when creating, restyling, animating, or extracting true-pixel 2D game
   character & non-human creature sprite sheets (Isometric 8-direction, Top-Down 4-direction,
-  2D Side-Scroller MapleStory-style Chibi, AND V3 Non-Human Parametric 8-Direction Quadruped
+  2D Side-Scroller Chibi, AND V3 Non-Human Parametric 8-Direction Quadruped
   Pets/Companions — cats, dogs, teacup piggies, spirit foxes, custom-morphed animals — plus
   universal everyday NPC actions) with Nano Banana 3 (NB3). V3 bundles 15 studio-grade Style
   Starter templates (humanoid + quadruped pets) paired with 100% clean-room CC0 2-Bone IK
@@ -42,7 +42,7 @@ Every sister folder is complete by itself and may be copied alone. Inside a sist
   - **🔬 V3 Zero-Jitter Fixed-Slot `200×150` Quadruped Extractor (`--archetype quad_pet_64`)**: Pink-safe chroma keying (zero pixel loss on pastel pink piggies!), enclosed belly-gap hole keying, warm-outline JPEG despill (`0.00%` leak), and exact zero-shift native slot mapping (never tricked by fluffy cheeks or long J-curved tails!).
   - **⭐ 3 New Clean-Room Quadruped Style Starters**: Golden Shiba Inu (`dog_shiba`), Fluffy Calico Cat (`cat_chibi`), and Chibi Teacup Pet Piggy (`teacup_piggy`) in `starters/quad_pet_64/`.
 - **Included from V2 (`v2.0.1`)**:
-  - `side2` (`side_chibi_64`, MapleStory-style 2D Side-Scroller Chibi: 1 NB3 `1×4` call → complete Left + Right cycle), V2 `--auto-pitch` extractor, and V5.3 `iso8`/`topdown4` rock-solid `0.00px` horizontal head/eye stability + `S / N` symmetric seams.
+  - `side2` (`side_chibi_64`, 2D Side-Scroller Chibi: 1 NB3 `1×4` call → complete Left + Right cycle), V2 `--auto-pitch` extractor, and V5.3 `iso8`/`topdown4` rock-solid `0.00px` horizontal head/eye stability + `S / N` symmetric seams.
 - **4 camera / rig modes**: `iso8` (Humanoid 8-dir) · `topdown4` (Humanoid 4-dir) · `side2` (2D Side-Scroller 2-dir R/L) · **`quad_iso8` (V3 Non-Human Quadruped 8-dir)**.
 - **6 iconic body archetypes**: `chibi_32` · `cozy_48` · `studio_64` *(Flagship Human)* · `heroic_128` · `side_chibi_64` *(2D Side-Scroller)* · **`quad_pet_64` *(V3 Parametric Quadruped Pets)***.
 - **15 bundled Style Starters** (`12 humanoid` + **`3 quadruped pets`**) + **2 bonus Xianxia `studio_64` starters** in [STARTER_CATALOG.json](./starters/STARTER_CATALOG.json).
@@ -56,7 +56,7 @@ Every sister folder is complete by itself and may be copied alone. Inside a sist
    - **Perspective / Creature Mode**:
      - `iso8` (Humanoid Isometric 8-dir — **5 NB3 calls/cycle** via `2×4`),
      - `topdown4` (Humanoid Top-Down 4-dir — **3 NB3 calls/cycle** via `2×4`),
-     - `side2` (Humanoid 2D Side-Scroller Chibi / MapleStory style — **ONLY 1 NB3 call/cycle** via `1×4`, Left auto-mirrored!), OR
+     - `side2` (Humanoid 2D Side-Scroller Chibi — **ONLY 1 NB3 call/cycle** via `1×4`, Left auto-mirrored!), OR
      - **`quad_iso8` (V3 Non-Human 4-Legged Pet / Creature 8-dir — 5 NB3 calls/cycle via `200×150` `2×4`, with Agent-Adaptive Species Sliders!)**?
    - **Body Archetype / Species**: `chibi_32`, `cozy_48`, `studio_64`, `heroic_128`, `side_chibi_64`, OR **`quad_pet_64`** (`cat_chibi` / `dog_shiba` / `teacup_piggy` / `fox_spirit` / custom Agent-tuned sliders)?
    - **Starting Point**: Restyle one of our bundled **Style Starters** (or a locked `side2` style master!) OR use the user's own character photo / sprite (`ref1`)?
@@ -77,11 +77,11 @@ Inspect [STARTER_CATALOG.json](./starters/STARTER_CATALOG.json) and [MANNEQUIN_C
 
 | Archetype | Perspective(s) | Cell | Char Height | Proportions | Iconic Benchmarks | Recommended NB3 Card |
 |---|---|---|---|---|---|---|
-| **`chibi_32`** | `iso8`, `topdown4` | `32×32` | `22–26px` | `~1.8` heads | Pokémon GBA/DS, Zelda: Minish Cap | **`4:3 2×4`** (`104×78`, `22.2×`) ⭐ |
-| **`cozy_48`** | `iso8`, `topdown4` | `48×48` | `33–39px` | `~2.2` heads | Stardew Valley, Eastward, Moonlighter | **`4:3 2×4`** (`140×105`, `16.5×`) ⭐ |
-| **`studio_64`** *(Flagship)* | `iso8`, `topdown4` | `64×64` | `54–59px` | `~2.7` heads | Witchbrook, Sea of Stars, Chrono Trigger | **`4:3 2×4`** (`180×135`, `12.8×`) ⭐ |
-| **`heroic_128`** | `iso8`, `topdown4` | `128×128` | `85–91px` | `~3.7` heads | Fire Emblem, Octopath HD, Castlevania | **`16:9 1×4`** `h0+h1` (`256×144`, `10.6×`) ⭐ |
-| **`side_chibi_64`** | `side2` | `64×64` | `54–58px` | `~1.8` heads | MapleStory, 2D Side-Scroller MMO/Platformer | **`16:9 1×4`** (`192×108`, `13.3×`) ⭐ |
+| **`chibi_32`** | `iso8`, `topdown4` | `32×32` | `22–26px` | `~1.8` heads | Handheld creature-collecting & adventure RPGs | **`4:3 2×4`** (`104×78`, `22.2×`) ⭐ |
+| **`cozy_48`** | `iso8`, `topdown4` | `48×48` | `33–39px` | `~2.2` heads | Farm life, small-town stories, shop-keeping adventures | **`4:3 2×4`** (`140×105`, `16.5×`) ⭐ |
+| **`studio_64`** *(Flagship)* | `iso8`, `topdown4` | `64×64` | `54–59px` | `~2.7` heads | Isometric life sims, modern retro JRPGs | **`4:3 2×4`** (`180×135`, `12.8×`) ⭐ |
+| **`heroic_128`** | `iso8`, `topdown4` | `128×128` | `85–91px` | `~3.7` heads | Tactics RPGs, HD-2D adventures, gothic action | **`16:9 1×4`** `h0+h1` (`256×144`, `10.6×`) ⭐ |
+| **`side_chibi_64`** | `side2` | `64×64` | `54–58px` | `~1.8` heads | 2D Side-Scroller Chibi MMO/Platformer | **`16:9 1×4`** (`192×108`, `13.3×`) ⭐ |
 | **`quad_pet_64`** *(V3 NEW!)* | **`quad_iso8`** | `64×64` | `31–44px` | Parametric Species Morph | Cats, Dogs/Shibas, Teacup Piggies, Spirit Foxes, Custom 4-Leg Pets | **`4:3 2×4`** (`200×150`, `11.5×`) ⭐ |
 
 ### Generation Cost / NB3 Call Budget
@@ -103,7 +103,7 @@ Inspect [STARTER_CATALOG.json](./starters/STARTER_CATALOG.json) and [MANNEQUIN_C
    - `chibi_32` & `cozy_48`: clean `1×2` dark vertical eyes (+ optional `1px` blush). **NO white sclera, NO eyebrows, NO mouth.**
    - `studio_64`: **56–59px lush studio craft** — expressive **jewel `2×3` colored anime eyes with a crisp `1px` white specular catchlight** framed by cheek side-locks, soft colored closed outlines, silky layered hair highlights. **ZERO cartoon mouth line, ZERO heavy eyebrows.**
    - `heroic_128`: full HD anime pixel eyes, delicate eyebrows, and subtle expression.
-   - **`side_chibi_64` (`side2` MapleStory Style)**: bright porcelain skin with soft rosy cheek blush, big glossy anime eyes with white catchlights, **tiny cute `1–2px` neutral closed dot mouth (NO wide white-teeth grin!)**, glossy horizontal hair highlight band, and **crisp `1px` PURE SOLID BLACK (`#000000`) outer pixel outline all around hair, head, hands, body, and shoes**!
+   - **`side_chibi_64` (`side2`)**: bright porcelain skin with soft rosy cheek blush, big glossy anime eyes with white catchlights, **tiny cute `1–2px` neutral closed dot mouth (NO wide white-teeth grin!)**, glossy horizontal hair highlight band, and **crisp `1px` PURE SOLID BLACK (`#000000`) outer pixel outline all around hair, head, hands, body, and shoes**!
 3. **`side2` Protruding Hands & Symmetric `1px` Bounce Law (V2)**:
    - Always keep `f0` & `f2` (passing frames) **`1px` HIGHER (UP)** and `f1` & `f3` (stride frames) **`1px` LOWER (DOWN)** — never `0px` stiff-frozen and never `3px` asymmetric limp!
    - Explicitly command **BOTH bright chubby hands clearly protruding outside hair/clothes on F1 & F3** (prevents long wavy hair or dark hoodies from burying the front hand and causing a single-frame flash on F4!).

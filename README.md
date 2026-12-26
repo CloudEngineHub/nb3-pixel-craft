@@ -3,7 +3,7 @@
 > **Part of the [☕ Pixel Barista](https://github.com/cayden970207/pixel-barista) curated pixel-art game craft collection.**  
 > **🏠 V3.1 (`v3.1.0`) — One Repository, Four Pixel Skills! Characters & pets · whole living scenes · props, plants & small animals · paper dolls. One `git clone` gives you all of them, or take just one.**  
 > **V3.1 全新：四个像素技能搬进同一个家！角色与宠物 · 会动的整张场景 · 道具植物小动物 · 纸娃娃换装。一次 `git clone` 全部带走，也可以只装其中一个。老用户 `git pull` 即可，原来的角色技能一个文件都没有搬动。**  
-> **V3 (`v3.0.0`) — Now Supporting Humanoids AND 🆕 Non-Human Parametric 8-Dir Quadruped Pets (`quad_iso8` — Dogs, Cats, Teacup Piggies, Spirit Foxes + Live Agent Anatomy Sliders!) alongside `iso8` · `topdown4` · `side2` (MapleStory Style)!**  
+> **V3 (`v3.0.0`) — Now Supporting Humanoids AND 🆕 Non-Human Parametric 8-Dir Quadruped Pets (`quad_iso8` — Dogs, Cats, Teacup Piggies, Spirit Foxes + Live Agent Anatomy Sliders!) alongside `iso8` · `topdown4` · `side2` (2D Side-Scroller Chibi)!**  
 > **Pick a Studio Style Starter → Restyle into Your Character or Pet in Nano Banana 3 → Stamp onto 100% Clean-Room CC0 2-Bone IK Mannequins → Native-Pitch Extract & Auto-Mirror into a Game-Ready Sprite Sheet for Godot 4 / Unity / Phaser 3 / RPG Maker.**  
 > **V3 重磅升级：正式迈入「非人类 8 向像素生物」时代！新增参数化四足 4-Leg 2-Bone IK 引擎（内置 `cat_chibi` / `dog_shiba` / `teacup_piggy` / `fox_spirit` 四大物种白模），并支持 Agent 按物种特征实时调参（头身比/身长/胖瘦/腿长/吻部/耳/尾）1 秒现算专属白模，彻底告别“猫套狗骨架、宠物猪变农场猪”！**
 
@@ -145,11 +145,11 @@ Never blindly upscale or downscale one skeleton! Each resolution tier and perspe
 
 | Archetype | Perspective(s) | Cell | Char Height | Proportions | Reference Games | Recommended NB3 Card (2K) |
 |---|---|---|---|---|---|---|
-| **`chibi_32`** | `iso8`, `topdown4` | `32×32` | `22–28px` | `~1.8` heads | Pokémon GBA/DS, Zelda: Minish Cap | **`4:3 2×4`** `104×78` (`22.2×`) ⭐ |
-| **`cozy_48`** | `iso8`, `topdown4` | `48×48` | `33–39px` | `~2.2` heads | Stardew Valley, Eastward, Moonlighter | **`4:3 2×4`** `140×105` (`16.5×`) ⭐ |
-| **`studio_64`** ⭐ | `iso8`, `topdown4` | `64×64` | `54–59px` | `~2.7` heads | Witchbrook, Sea of Stars, Chrono Trigger | **`4:3 2×4`** `180×135` (`12.8×`) ⭐ |
-| **`heroic_128`** | `iso8`, `topdown4` | `128×128` | `85–91px` | `~3.7` heads | Fire Emblem, Octopath HD, Castlevania | **`16:9 1×4`** `h0+h1` `256×144` (`10.6×`) ⭐ |
-| **`side_chibi_64`** | `side2` | `64×64` | `54–58px` | `~1.8` heads | MapleStory, 2D Side-Scroller MMO/Platformer | **`16:9 1×4`** `192×108` (`13.3×`) ⭐ |
+| **`chibi_32`** | `iso8`, `topdown4` | `32×32` | `22–28px` | `~1.8` heads | Handheld creature-collecting & adventure RPGs | **`4:3 2×4`** `104×78` (`22.2×`) ⭐ |
+| **`cozy_48`** | `iso8`, `topdown4` | `48×48` | `33–39px` | `~2.2` heads | Farm life, small-town stories, shop-keeping adventures | **`4:3 2×4`** `140×105` (`16.5×`) ⭐ |
+| **`studio_64`** ⭐ | `iso8`, `topdown4` | `64×64` | `54–59px` | `~2.7` heads | Isometric life sims, modern retro JRPGs | **`4:3 2×4`** `180×135` (`12.8×`) ⭐ |
+| **`heroic_128`** | `iso8`, `topdown4` | `128×128` | `85–91px` | `~3.7` heads | Tactics RPGs, HD-2D adventures, gothic action | **`16:9 1×4`** `h0+h1` `256×144` (`10.6×`) ⭐ |
+| **`side_chibi_64`** | `side2` | `64×64` | `54–58px` | `~1.8` heads | 2D Side-Scroller Chibi MMO/Platformer | **`16:9 1×4`** `192×108` (`13.3×`) ⭐ |
 | **`quad_pet_64`** 🆕 | **`quad_iso8`** | `64×64` | `31–44px` | Parametric Morph | Cats, Dogs/Shibas, Teacup Piggies, Spirit Foxes, Custom 4-Leg Pets | **`4:3 2×4`** `200×150` (`11.5×`) ⭐ |
 
 ---
@@ -212,7 +212,7 @@ Make towns, teahouses, taverns, and classrooms feel genuinely alive without draw
 ## ⚡ 3-Step Ultra-Simple Workflow & Generation Budget
 
 ### 💬 Copy-Paste Agent Prompts (Just Say This After Installing!)
-- **🆕 冒险岛风 2D 横版萌系角色（仅 2 次生图！）**：*"用 `nb3-pixel-character-craft` 的 `side2`（`side_chibi_64`）横版萌系档，把我的角色照片做成冒险岛风格的左右双向行走精灵表（纯黑 1px 外描边 + 对称 1px 轻弹），导出一张 `180ms/帧` 原地行走 GIF 给我看！"*
+- **🆕 2D 横版萌系角色（仅 2 次生图！）**：*"用 `nb3-pixel-character-craft` 的 `side2`（`side_chibi_64`）横版萌系档，把我的角色照片做成横版萌系的左右双向行走精灵表（纯黑 1px 外描边 + 对称 1px 轻弹），导出一张 `180ms/帧` 原地行走 GIF 给我看！"*
 - **试水体验（仅 2 次生图）**：*"用 `nb3-pixel-character-craft`，拿 `studio_64` 的东方仙侠母版改成一个白发红衣女剑客，先试跑 1 个方向的走路动画给我看看。"*
 - **俯视 4 向咖啡师（3 次生图，56–59px 顶配档）**：*"Use `nb3-pixel-character-craft` to restyle the `studio_64` `jp_urban` starter (keep full 56–59px height & 2×3 jewel eyes!) into a café barista and generate a complete `topdown4` 4-direction walk spritesheet for Godot 4."*
 - **等距 8 向 + 日常动作**：*"用 `nb3-pixel-character-craft`，把我的角色图套上 `studio_64` 的 `iso8` 8向行走，再配一个坐桌喝茶和聊天通用动作。"*
