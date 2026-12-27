@@ -1,14 +1,13 @@
 # 🎨 Nano Banana 3 Pixel Craft **V3.1** (`nb3-pixel-craft`)
 
+### Make the pixel game you've always wanted, even if you can't draw.
+Tell your AI agent what you imagine. With Nano Banana 3, it makes the characters, pets, places, furniture and clothes, ready to put into your game.
+
+### 不会画画，也能做出自己喜欢的像素游戏。
+把你想要的告诉 AI Agent，它会用 Nano Banana 3 帮你做出角色、宠物、场景、家具和衣服，直接放进你的游戏。
+
 *Formerly `nb3-pixel-character-craft`. Old links still lead here, and the character skill keeps that name, so nothing you installed has to change.*  
 *原名 `nb3-pixel-character-craft`。旧链接照样能打开；角色技能沿用原来的名字，已经装好的不用重装。*
-
-> **Part of the [☕ Pixel Barista](https://github.com/cayden970207/pixel-barista) curated pixel-art game craft collection.**  
-> **🏠 V3.1 (`v3.1.0`) — One Repository, Four Pixel Skills! Characters & pets · whole living scenes · props, plants & small animals · paper dolls. One `git clone` gives you all of them, or take just one.**  
-> **V3.1 全新：四个像素技能搬进同一个家！角色与宠物 · 会动的整张场景 · 道具植物小动物 · 纸娃娃换装。一次 `git clone` 全部带走，也可以只装其中一个。老用户 `git pull` 即可，原来的角色技能一个文件都没有搬动。**  
-> **V3 (`v3.0.0`) — Now Supporting Humanoids AND 🆕 Non-Human Parametric 8-Dir Quadruped Pets (`quad_iso8` — Dogs, Cats, Teacup Piggies, Spirit Foxes + Live Agent Anatomy Sliders!) alongside `iso8` · `topdown4` · `side2` (2D Side-Scroller Chibi)!**  
-> **Pick a Studio Style Starter → Restyle into Your Character or Pet in Nano Banana 3 → Stamp onto 100% Clean-Room CC0 2-Bone IK Mannequins → Native-Pitch Extract & Auto-Mirror into a Game-Ready Sprite Sheet for Godot 4 / Unity / Phaser 3 / RPG Maker.**  
-> **V3 重磅升级：正式迈入「非人类 8 向像素生物」时代！新增参数化四足 4-Leg 2-Bone IK 引擎（内置 `cat_chibi` / `dog_shiba` / `teacup_piggy` / `fox_spirit` 四大物种白模），并支持 Agent 按物种特征实时调参（头身比/身长/胖瘦/腿长/吻部/耳/尾）1 秒现算专属白模，彻底告别“猫套狗骨架、宠物猪变农场猪”！**
 
 ---
 
@@ -51,6 +50,15 @@ One body for a whole cast. Clothes, hair and hats are layers that walk, sit, sip
 **The scene, the props and the dolls in these pictures were made by the code in this repository, without a single paid image.** / 表里的场景、道具和纸娃娃全部由仓库里的代码生成，没有花一张付费图。
 
 ➡️ [Install all or one / 安装](#-installation--安装为-agent-skill)
+
+---
+
+> **Part of the [☕ Pixel Barista](https://github.com/cayden970207/pixel-barista) curated pixel-art game craft collection.**  
+> **🏠 V3.1 (`v3.1.0`) — One Repository, Four Pixel Skills! Characters & pets · whole living scenes · props, plants & small animals · paper dolls. One `git clone` gives you all of them, or take just one.**  
+> **V3.1 全新：四个像素技能搬进同一个家！角色与宠物 · 会动的整张场景 · 道具植物小动物 · 纸娃娃换装。一次 `git clone` 全部带走，也可以只装其中一个。老用户 `git pull` 即可，原来的角色技能一个文件都没有搬动。**  
+> **V3 (`v3.0.0`) — Now Supporting Humanoids AND 🆕 Non-Human Parametric 8-Dir Quadruped Pets (`quad_iso8` — Dogs, Cats, Teacup Piggies, Spirit Foxes + Live Agent Anatomy Sliders!) alongside `iso8` · `topdown4` · `side2` (2D Side-Scroller Chibi)!**  
+> **Pick a Studio Style Starter → Restyle into Your Character or Pet in Nano Banana 3 → Stamp onto 100% Clean-Room CC0 2-Bone IK Mannequins → Native-Pitch Extract & Auto-Mirror into a Game-Ready Sprite Sheet for Godot 4 / Unity / Phaser 3 / RPG Maker.**  
+> **V3 重磅升级：正式迈入「非人类 8 向像素生物」时代！新增参数化四足 4-Leg 2-Bone IK 引擎（内置 `cat_chibi` / `dog_shiba` / `teacup_piggy` / `fox_spirit` 四大物种白模），并支持 Agent 按物种特征实时调参（头身比/身长/胖瘦/腿长/吻部/耳/尾）1 秒现算专属白模，彻底告别“猫套狗骨架、宠物猪变农场猪”！**
 
 ---
 
