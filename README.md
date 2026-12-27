@@ -199,6 +199,15 @@ Make towns, teahouses, taverns, and classrooms feel genuinely alive without draw
 
 ![Universal Everyday NPC Actions Animated Demo](./samples/gifs/demo_universal_actions.gif)
 
+From the card to a painted figure in one order (about US$0.025), cut by `extract_nb3_strip.py`, nothing retouched / 从卡片到成品只生了一张图，切出来没有修过：
+
+![Drinking tea: grey card and painted figure](./samples/gifs/demo_action_tea_painted.gif)
+
+**And with furniture** / **放进家具里**: walk in, sit down, drink, get up. The same places first with the grey figure, then dressed. [How it works / 说明](./skills/nb3-pixel-paperdoll-craft/references/figures-and-objects.md)
+
+![The grey figure uses a chair](./skills/nb3-pixel-paperdoll-craft/samples/room_grey.gif)
+![The same room with dressed paper dolls](./skills/nb3-pixel-paperdoll-craft/samples/room_dressed.gif)
+
 | Action ID | Label | Directions | `propScope` | NB3 Calls |
 |---|---|---|---|---|
 | `uni_sleep_bed` | 🛏️ Sleep in Bed (Breathing) | 2-dir (`SE/SW`) | `none` | 1 |
