@@ -44,12 +44,12 @@ class PaperDoll(unittest.TestCase):
         self.assertTrue((read(os.path.join(self.d, 'body.png')) == read(os.path.join(ROOT, 'kit', 'body', 'body.png'))).all())
 
     def test_cut_gives_the_garment_back(self):
-        for kind, names in (('top', ('top_sweater', 'shoes_leather')), ('bottom', ('bottom_trousers',)), ('set', ('set_raincoat',))):
+        for kind, names in (('top', ('top_sweater', 'shoes_leather')), ('bottom', ('bottom_trousers',)), ('set', ('top_sweater', 'bottom_skirt'))):
             s, o = os.path.join(self.d, 's.png'), os.path.join(self.d, kind + '.png')
             self.assertEqual(run('scripts/paper_doll.py', 'practise', s, *layer(*names))[0], 0)
             code, text = run('scripts/paper_doll.py', 'cut', s, o, '--kind', kind)
             self.assertEqual(code, 0, text)
-            a, b = read(o)[..., 3] > 0, read(layer(names[0])[0])[..., 3] > 0
+            a, b = read(o)[..., 3] > 0, np.any([read(q)[..., 3] > 0 for q in layer(*names)[:2 if kind == 'set' else 1]], 0)
             self.assertGreater((a & b).sum() / (a | b).sum(), .86, kind)
         self.assertTrue(os.path.exists(os.path.join(self.d, 'top_shoes.png')))
 
