@@ -20,6 +20,10 @@ compatibility: Python 3.9+ with Pillow, numpy and scipy. Painted clothes need a 
 
 ![sixteen cells of four dressed dolls](samples/dolls.png)
 
+The same method in a real game, with painted clothes (a screenshot to look at: its art is not part of this skill and not free to use):
+
+![a wardrobe in a game: every tap changes one layer](samples/in_a_game.gif)
+
 ## Start here (no key, no cost)
 
 ```bash

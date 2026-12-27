@@ -208,6 +208,13 @@ From the card to a painted figure in one order (about US$0.025), cut by `extract
 ![The grey figure uses a chair](./skills/nb3-pixel-paperdoll-craft/samples/room_grey.gif)
 ![The same room with dressed paper dolls](./skills/nb3-pixel-paperdoll-craft/samples/room_dressed.gif)
 
+**The paper doll in a real game** / **纸娃娃用在真正的游戏里**: tap a piece, one layer changes, the figure keeps walking. 点一件换一件，人物照样在走。
+
+![A wardrobe in a game made with the paper-doll method](./skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif)
+
+*A screenshot to look at. The clothes, hair and rooms in it belong to that game and are not in this repository; what you get here are ten simple sample pieces and the tools to make your own.*  
+*这张只供观看：里面的衣服、发型和场景属于那个游戏，仓库里没有；这里提供的是 10 个简单样品和自己制作的工具。*
+
 | Action ID | Label | Directions | `propScope` | NB3 Calls |
 |---|---|---|---|---|
 | `uni_sleep_bed` | 🛏️ Sleep in Bed (Breathing) | 2-dir (`SE/SW`) | `none` | 1 |
@@ -419,4 +426,4 @@ nb3-pixel-craft/
 
 - **All Style Starters, Mannequins, `ref2` Pose Cards, Action Skeletons, and Showcase Samples (`starters/`, `mannequins/`, `samples/`)**: **CC0 1.0 Universal (Public Domain)** — 100% clean-room original; free for commercial and indie games with no attribution required.
 - **All Scripts, Viewer, and Documentation (`tools/`, `viewer/`, `*.md`)**: **MIT License**.
-- **The sister skills (`skills/*`)** keep the same split, each with its own `LICENSE`: pictures **CC0-1.0**, code and text **MIT**.
+- **The sister skills (`skills/*`)** keep the same split, each with its own `LICENSE`: pictures **CC0-1.0**, code and text **MIT**. One exception: `skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif` is a screenshot of a game, all rights reserved.
