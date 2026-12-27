@@ -277,8 +277,8 @@ def hair_bob(R, J, y, m='auburn'):
 
 def hair_short(R, J, y, m='dark'):
     h = J['head']
-    R.ell((h[0], h[1] + 1.0, h[2] - .8), (10.1, 9.6, 9.6), y, HEAD + 100, m, .6, keep=lambda a, b, c: (b > .30 + .55 * np.maximum(c, 0) - .10 * np.sin(a * 9)) | ((c < -.05) & (b > -.55)))
-    R.ell((h[0] + 2.4, h[1] + 8.4, h[2] + 3.2), (5.4, 2.9, 4.4), y, HEAD + 100, m, .7)
+    R.ell((h[0], h[1] + .7, h[2] - .8), (10.1, 9.6, 9.6), y, HEAD + 100, m, .6, keep=lambda a, b, c: (b > .30 + .55 * np.maximum(c, 0) - .10 * np.sin(a * 9)) | ((c < -.05) & (b > -.55)))
+    R.ell((h[0] + 2.4, h[1] + 6.0, h[2] + 3.2), (5.4, 2.9, 4.4), y, HEAD + 100, m, .7)
 
 
 WARDROBE = dict(hair_bob=hair_bob, hair_short=hair_short, top_sweater=sweater, top_tee=tee, shoes_leather=shoes, bottom_trousers=trousers, bottom_skirt=skirt)
@@ -352,7 +352,7 @@ def main():
             R = Raster()
             J = joints(**POSES['sit'])
             body(R, J, i * 45, grey=True)
-            o[i * 64:i * 64 + 64] = R.draw(i in (0, 4))[0]
+            o[i * 64:i * 64 + 64] = R.draw(True)[0]
         return write(o, a.out)
     if a.what == 'things':
         for n, (rows, c) in THINGS.items():

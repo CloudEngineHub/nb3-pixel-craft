@@ -82,7 +82,7 @@ class Grey(Doll):
             yaw = U.YAW[side]
             J = F.step(k[2] if pose == 'walk' else s.plan['stand'], side in 'SN') if pose in ('walk', 'stand') else F.joints(**F.POSES[pose])
             R = F.Raster(); F.body(R, J, yaw, grey=True)
-            o = R.draw(side in 'SN')[0]
+            o = R.draw(True)[0]
             eyes = F.face(o, J, yaw); dark = (eyes[..., 3] > 0) & (eyes[..., :3].sum(-1) < 200)
             o[dark] = eyes[dark]
             s.known[k] = o, hand_of(J, yaw, R)
@@ -92,10 +92,7 @@ class Grey(Doll):
 
 
 def lifted(f, up, plan):
-    f = f.copy()
-    if up:
-        f[:plan['split']] = f[1:plan['split'] + 1].copy()
-    return f
+    return P.lifted(f, plan['split']) if up else f.copy()
 
 
 def hand_of(J, yaw, R):
