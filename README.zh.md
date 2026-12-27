@@ -8,9 +8,9 @@
 
 ---
 
-<p align="center"><img src="./docs/home/walk_and_sit.webp" width="100%" alt="有人从码头走到水磨坊旁的长椅，坐了下来"></p>
+<p align="center"><img src="./docs/home/street.webp" width="100%" alt="人们在开满小店的街上散步，街角立着一座金色铜像"></p>
 
-<p align="center"><b>人物在你的世界里走动，还会坐下来。</b><br>这座水磨坊随工具一起送，全部由代码做成，没有花一张付费图。</p>
+<p align="center"><b>做出一整条街，让人住进去。</b><br>他们会散步、坐下、挥手。这条街来自作者自己的游戏。</p>
 
 ## 你说一句，它就做出来
 
@@ -70,7 +70,7 @@ AI 助手必须先告诉你价钱，才能下单。[其他安装方式](./docs/T
 
 <p align="center"><img src="./skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif" width="600" alt="游戏里的衣橱：点一件，换一件"></p>
 
-<p align="center">作者自己的游戏里的纸娃娃：点一件，她就穿上。页面最上面的水族馆也来自同一个游戏。<br><i>这两张只供观看，里面的素材不在这个仓库里。</i></p>
+<p align="center">作者自己的游戏里的纸娃娃：点一件，她就穿上。页面最上面的水族馆和街道也来自同一个游戏。<br><i>这三张只供观看，里面的素材不在这个仓库里。</i></p>
 
 ## 四个技能，一个家
 
@@ -87,4 +87,4 @@ AI 助手会自己找到对的那一个。尺寸、命令和所有细节都在[�
 
 ## 授权
 
-图片是 [CC0](./LICENSE)：可以免费用在你的游戏里，不用署名。代码和文字是 MIT。只有两张图仅供观看、保留所有权利：`docs/home/hero.webp` 和 `skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif`。
+图片是 [CC0](./LICENSE)：可以免费用在你的游戏里，不用署名。代码和文字是 MIT。只有三张图仅供观看、保留所有权利：`docs/home/hero.webp`、`docs/home/street.webp` 和 `skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif`。

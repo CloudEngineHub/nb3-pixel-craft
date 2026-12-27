@@ -8,9 +8,9 @@
 
 ---
 
-<p align="center"><img src="./docs/home/walk_and_sit.webp" width="100%" alt="Somebody walks from the jetty to a bench beside a water mill and sits down"></p>
+<p align="center"><img src="./docs/home/street.webp" width="100%" alt="People stroll along a street of small shops, past a golden statue on the corner"></p>
 
-<p align="center"><b>People walk around in your world, and sit down in it.</b><br>This water mill comes with the kit. Code built it, without a single paid picture.</p>
+<p align="center"><b>Build a whole street, and let people live in it.</b><br>They walk, sit down and wave. This street is from the author's own game.</p>
 
 ## You say it, you get it
 
@@ -70,7 +70,7 @@ Your agent has to tell you the price before it orders anything. <a href="./docs/
 
 <p align="center"><img src="./skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif" width="600" alt="A wardrobe in a game: every tap changes one piece of clothing"></p>
 
-<p align="center">The paper doll in the author's own game: tap a piece, and she wears it. The aquarium at the top of this page is from the same game.<br><i>Both are here to look at. Their art is not part of this repository.</i></p>
+<p align="center">The paper doll in the author's own game: tap a piece, and she wears it. The aquarium and the street at the top of this page are from the same game.<br><i>All three are here to look at. Their art is not part of this repository.</i></p>
 
 ## Four skills, one home
 
@@ -87,4 +87,4 @@ Your agent finds the right one by itself. Sizes, commands and all the details ar
 
 ## License
 
-Pictures are [CC0](./LICENSE): use them in your game, free, no credit needed. Code and text are MIT. Two pictures are only to look at, all rights reserved: `docs/home/hero.webp` and `skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif`.
+Pictures are [CC0](./LICENSE): use them in your game, free, no credit needed. Code and text are MIT. Three pictures are only to look at, all rights reserved: `docs/home/hero.webp`, `docs/home/street.webp` and `skills/nb3-pixel-paperdoll-craft/samples/in_a_game.gif`.
