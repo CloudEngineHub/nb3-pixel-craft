@@ -132,10 +132,10 @@ Everything below is **100% clean-room original**, bundled right inside this repo
 | **⭐ `starters/`** | **15 Studio-Grade Style Starters** (`12 humanoid: 4 archetypes × 3 styles` + **`3 V3 quadruped pets: Shiba Inu, Calico Cat, Teacup Pet Piggy`** + 2 bonus Xianxia `64×64` starters), each with a 1:1 transparent PNG & ready-to-drop `512×512 #FF00FF` NB3 card | **CC0-1.0** |
 | **🦴 `mannequins/`** | **40 Procedural CC0 2-Bone IK Mannequin Sheets (1,952 frames total, `0` clipping!)** covering **Humanoid `iso8` + `topdown4`** (`V5.3` 24 sheets), **2D Side-Scroller `side2`** (`side_chibi_64`, 4 sheets), AND **🆕 V3 Parametric Quadruped `quad_iso8`** (`cat_chibi / dog_shiba / teacup_piggy / fox_spirit`, 12 sheets + 60 `200×150` `2×4` cards!) | **CC0-1.0** |
 | **🎭 `mannequins/actions/`** | **14 Universal Everyday NPC Action Skeletons** (`studio_64`, 2-dir & 4-dir, 4-frame loops — sleeping, tea-toasting, eating, chatting, arguing, bowing, clapping, waving, stretching, etc.) with strict `propScope` rules (zero furniture baked in!) | **CC0-1.0** |
-| **🛠️ `tools/`** | **6 Zero-Setup Python CLI Scripts** (`uv run --with pillow --with numpy`): V5.3 humanoid generator (`build_mannequin_library.py`), V2 `side2` generator (`build_side2_mannequins.py`), **🆕 V3 Agent-Adaptive Parametric Quadruped CLI (`build_quad_mannequins.py`)**, V3 native-pitch + pink-safe fixed-slot extractor (`extract_nb3_strip.py`), stabilizer & gait QC (`stabilize_strip.py`), and auto-mirroring sheet assembler (`assemble_sheet.py`) | **MIT** |
+| **🛠️ `tools/`** | **7 Zero-Setup Python CLI Scripts** (`uv run --with pillow --with numpy`): V5.3 humanoid generator (`build_mannequin_library.py`), V2 `side2` generator (`build_side2_mannequins.py`), **🆕 V3 Agent-Adaptive Parametric Quadruped CLI (`build_quad_mannequins.py`)**, V3 native-pitch + pink-safe fixed-slot extractor (`extract_nb3_strip.py`), stabilizer & gait QC (`stabilize_strip.py`), and auto-mirroring sheet assembler (`assemble_sheet.py`) | **MIT** |
 | **🆕 `skills/`** | **3 complete sister skills**: living scenes with a finished starter place and 30 ready props, single props / plants / small animals, and a paper doll with a body and 11 sample layers. Each with its own `SKILL.md`, `LICENSE` and samples | **MIT** code · **CC0-1.0** art |
 | **📖 `SKILL.md` & `references/`** | **Full V3 Agent Runbook** (4-question onboarding, Pilot Gate, Agent-Adaptive Species Morph Protocol, Mode A Auto + Mode B Web Relay), battle-tested NB3 prompt cookbook (`prompt-templates.md`, incl. **Templates S1/S2 & Q1/Q2**), Godot 4 / Unity / Phaser 3 / RPG Maker import cheat sheet (`engine-import-guide.md`), and **🆕 V3.1 living-motion guide** (`living-motion-guide.md`) | **MIT** |
-| **🖥️ `viewer/index.html`** | **Interactive Local Browser Viewer** with strict integer pixel scaling, starter prompt copier, 8-dir compass inspector, V2 `side2` showcase, and playable WASD courtyard sandbox | **MIT** |
+| **🖥️ `viewer/index.html`** | **Interactive Local Browser Viewer** with strict integer pixel scaling, starter prompt copier, 8-dir compass inspector, and playable WASD courtyard sandbox | **MIT** |
 
 ---
 
@@ -384,6 +384,7 @@ nb3-pixel-craft/
 │   └── living-motion-guide.md     # 🆕 V3.1 Speeds, breathing, sitting, rests, small creatures, eye checklist
 ├── tools/
 │   ├── build_mannequin_library.py # Procedural V5.3 2-Bone IK CC0 mannequin generator (iso8/topdown4)
+│   ├── build_action_mannequins.py # The 14 everyday actions as grey figures and pose cards
 │   ├── build_side2_mannequins.py  # V2 2D Side-Scroller Chibi CC0 generator (idle/walk/run/jump)
 │   ├── build_quad_mannequins.py   # V3 Agent-adaptive parametric quadruped generator (quad_iso8)
 │   ├── extract_nb3_strip.py       # Lossless virtual-grid + V2 --auto-pitch native-pitch extractor

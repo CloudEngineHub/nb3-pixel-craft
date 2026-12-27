@@ -147,14 +147,14 @@ STRICT CONTINUITY & GRID LOCK:
 ## 5. Template D — Universal Everyday Action Stamping (4-Frame Loop, `studio_64`)
 
 - **Inputs**: `Image 1 = ref1`, `Image 2 = mannequins/actions/cards/ref2_<action_id>[_NE].png`
-- **Aspect Ratio / Resolution**: `16:9`, `2K` (`128×72` virtual grid)
+- **Aspect Ratio / Resolution**: `16:9`, `2K` (`160×90` virtual grid, the same as the `studio_64` walk)
 
 ```text
 Dress the 4-frame greyscale action mannequin strip in Image 2 as the exact character
 from Image 1 performing "<ACTION LABEL>".
 
 STRICT RULES:
-- Match Image 2's exact 128x72 coarse virtual pixel grid (~44-48 blocks tall, head ~13-14 blocks wide),
+- Match Image 2's exact 160x90 coarse virtual pixel grid (~56-58 blocks tall when standing, head ~19 blocks wide),
   exact posture, torso tilt, seated/standing knee bend, and hand gesture per frame.
 - 100% flat solid #FF00FF magenta background, zero blur, zero anti-aliasing, zero ground shadow.
 - PROP SCOPE RULE:

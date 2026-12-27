@@ -200,12 +200,13 @@ Use `<SKILL_DIR>/mannequins/actions/cards/ref2_uni_*.png` (4-frame loops, see [A
 - **`propScope: none`**: **STRICTLY ZERO furniture/chairs/tables/props** so sprites blend seamlessly with your scene's Y-sorted furniture.
 - **`propScope: handheld`**: draw **ONLY the tiny handheld cup/bowl/skewer**; strictly zero tables or stools.
 - Assemble 2-dir (`SE → SE, SW`) or 4-dir (`SE, NE → SE, SW, NE, NW`) with `--perspective action2` or `--perspective action4`.
+- Same size, grid (`160×90`) and feet (row `58`) as the walk; a seated hip lies on row `45`. Another pose: change a few numbers in `<SKILL_DIR>/tools/build_action_mannequins.py` and run it with an output folder of your own.
 
 ---
 
 ## 5. Interactive Local Viewer & Custom Mannequins
 
-- Preview all 12 Style Starters, all CC0 `iso8` / `topdown4` / **`side2`** mannequins, and the playable WASD sandbox:
+- Preview all 12 Style Starters, the CC0 `iso8` / `topdown4` mannequins, the 14 actions and the playable WASD sandbox (`side2` and the pets are not in the viewer: open their sheets in `mannequins/`):
 ```bash
 cd <SKILL_DIR> && python3 -m http.server 8899
 # Open http://127.0.0.1:8899/viewer/
