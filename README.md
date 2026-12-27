@@ -42,8 +42,8 @@ One thing at a time, on the right grid and in the right size: furniture, stalls,
 <td width="360"><a href="./skills/nb3-pixel-paperdoll-craft/SKILL.md"><img src="./skills/nb3-pixel-paperdoll-craft/samples/dolls.gif" width="340" alt="one body in many clothes, walking, reading and drinking tea"></a></td>
 <td><b>👗 Paper Dolls / 纸娃娃换装</b><br>
 <a href="./skills/nb3-pixel-paperdoll-craft/SKILL.md"><code>nb3-pixel-paperdoll-craft</code></a><br><br>
-One body for a whole cast. Clothes, hair and hats are layers that walk, sit, sip and read in every pose.<br>
-一个身体，全镇共用：衣服、头发、帽子都是图层，走路、坐下、喝茶、看书都跟着动。</td>
+One body for a whole cast. Clothes and hair are layers that walk, sit, sip and read in every pose. With a <a href="./skills/nb3-pixel-paperdoll-craft/references/figures-and-objects.md">guide to people and furniture</a>: chairs, sofas, counters, doors.<br>
+一个身体，全镇共用：衣服、头发都是图层，走路、坐下、喝茶、看书都跟着动。附<a href="./skills/nb3-pixel-paperdoll-craft/references/figures-and-objects.md">人和家具怎么配合</a>：椅子、沙发、柜台、门。</td>
 </tr>
 </table>
 
