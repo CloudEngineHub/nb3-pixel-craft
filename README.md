@@ -1,4 +1,7 @@
-# 🎨 Nano Banana 3 Pixel Character Craft **V3.1** (`nb3-pixel-character-craft`)
+# 🎨 Nano Banana 3 Pixel Craft **V3.1** (`nb3-pixel-craft`)
+
+*Formerly `nb3-pixel-character-craft`. Old links still lead here, and the character skill keeps that name, so nothing you installed has to change.*  
+*原名 `nb3-pixel-character-craft`。旧链接照样能打开；角色技能沿用原来的名字，已经装好的不用重装。*
 
 > **Part of the [☕ Pixel Barista](https://github.com/cayden970207/pixel-barista) curated pixel-art game craft collection.**  
 > **🏠 V3.1 (`v3.1.0`) — One Repository, Four Pixel Skills! Characters & pets · whole living scenes · props, plants & small animals · paper dolls. One `git clone` gives you all of them, or take just one.**  
@@ -241,40 +244,40 @@ One clone, updated later with `git pull` / 一次克隆，以后 `git pull` 就�
 
 ```bash
 # Antigravity (global — one-line install)
-git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ~/.gemini/config/skills/nb3-pixel-character-craft
+git clone https://github.com/cayden970207/nb3-pixel-craft.git ~/.gemini/config/skills/nb3-pixel-character-craft
 
 # 🆕 Claude Code (global — all four skills show up by themselves)
-git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ~/.claude/skills/nb3-pixel-character-craft
+git clone https://github.com/cayden970207/nb3-pixel-craft.git ~/.claude/skills/nb3-pixel-character-craft
 
 # Or project-local (.agents/skills/ — works across Antigravity / Cursor / Codex)
-git clone https://github.com/cayden970207/nb3-pixel-character-craft.git ./.agents/skills/nb3-pixel-character-craft
+git clone https://github.com/cayden970207/nb3-pixel-craft.git ./.agents/skills/nb3-pixel-character-craft
 ```
 
 ### Only one / 只装一个
 ```bash
 # Any agent, with npx skills (take --skill away for the whole family)
-npx skills add cayden970207/nb3-pixel-character-craft --skill nb3-pixel-scene-craft
-npx skills add cayden970207/nb3-pixel-character-craft --skill nb3-pixel-prop-craft
-npx skills add cayden970207/nb3-pixel-character-craft --skill nb3-pixel-paperdoll-craft
+npx skills add cayden970207/nb3-pixel-craft --skill nb3-pixel-scene-craft
+npx skills add cayden970207/nb3-pixel-craft --skill nb3-pixel-prop-craft
+npx skills add cayden970207/nb3-pixel-craft --skill nb3-pixel-paperdoll-craft
 ```
 
 ```text
 # Claude Code, as a plugin: type one of these lines in the chat (Claude Code 2.1.275 or newer)
 
 # only scenes / 只要场景
-/plugin install nb3-pixel-scene-craft --marketplace cayden970207/nb3-pixel-character-craft
+/plugin install nb3-pixel-scene-craft --marketplace cayden970207/nb3-pixel-craft
 
 # only props, plants, animals / 只要道具、植物、小动物
-/plugin install nb3-pixel-prop-craft --marketplace cayden970207/nb3-pixel-character-craft
+/plugin install nb3-pixel-prop-craft --marketplace cayden970207/nb3-pixel-craft
 
 # only paper dolls / 只要纸娃娃
-/plugin install nb3-pixel-paperdoll-craft --marketplace cayden970207/nb3-pixel-character-craft
+/plugin install nb3-pixel-paperdoll-craft --marketplace cayden970207/nb3-pixel-craft
 
 # all four / 四个一起
-/plugin install nb3-pixel-character-craft --marketplace cayden970207/nb3-pixel-character-craft
+/plugin install nb3-pixel-character-craft --marketplace cayden970207/nb3-pixel-craft
 ```
 
-An older Claude Code, or you would rather choose from a list: `/plugin marketplace add cayden970207/nb3-pixel-character-craft`, then `/plugin` and pick. Updates come through the same panel (**Marketplaces** → `nb3-pixel-craft` → **Update marketplace**). / 旧版 Claude Code，或者想从列表里挑：先 `/plugin marketplace add cayden970207/nb3-pixel-character-craft`，再打开 `/plugin` 选。更新也在同一个面板里。
+An older Claude Code, or you would rather choose from a list: `/plugin marketplace add cayden970207/nb3-pixel-craft`, then `/plugin` and pick. Updates come through the same panel (**Marketplaces** → `nb3-pixel-craft` → **Update marketplace**). / 旧版 Claude Code，或者想从列表里挑：先 `/plugin marketplace add cayden970207/nb3-pixel-craft`，再打开 `/plugin` 选。更新也在同一个面板里。
 
 Or by hand: copy one folder out of `skills/` into the skills folder of your agent. Each is complete by itself. / 或者直接把 `skills/` 里的一个文件夹复制到你的技能目录，单独也能用。
 
@@ -348,7 +351,7 @@ See [references/engine-import-guide.md](./references/engine-import-guide.md) for
 ## 📁 Repository Structure (V3.1)
 
 ```text
-nb3-pixel-character-craft/
+nb3-pixel-craft/
 ├── SKILL.md                       # The character skill + the signpost to its three sisters
 ├── README.md                      # Bilingual visual tour & quickstart
 ├── LICENSE                        # Dual License: CC0-1.0 (art/starters/mannequins) + MIT (code)
