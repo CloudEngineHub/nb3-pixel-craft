@@ -127,7 +127,7 @@ Give a photo, a drawing or one sentence. You get one figure that looks the same 
 
 **Say for example:** *“Use nb3-pixel-character-craft. Make my corgi: short legs, big ears, white chest. It shall walk and run in 8 directions.”*
 
-**Shall it do more than walk?** Sit down, lie down, sleep, eat, be stroked, each animal in its own manner: then let Nano Banana 3 design it freely first, without a skeleton. That way pets come out rounder and livelier. Three to four pictures, about US$0.10 for one pet; the walking legs are set by code, which the agent has to write for each animal. → [Lovable pets, step by step](./skills/nb3-pixel-prop-craft/references/pets.md)
+**Shall it do more than walk?** Sit down, lie down, sleep, eat, be stroked, each animal in its own manner: then let Nano Banana 3 design it freely first, without a skeleton. That way pets come out rounder and livelier. Three to four pictures, about US$0.10 for one pet; the walking legs are set by a tool of the skill, without another picture. → [Lovable pets, step by step](./skills/nb3-pixel-prop-craft/references/pets.md)
 
 Birds, fish and crabs belong to [part 4](#4-things-plants-and-small-animals), whales too.
 

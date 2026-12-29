@@ -93,7 +93,13 @@ $PY $SKILL/scripts/pet_sheet.py letters cut_size cut_a cut_b --out hedgehog.txt 
 # 3 mend by hand in hedgehog.txt: one letter is one pixel. Then the sheet
 $PY $SKILL/scripts/pet_sheet.py pack hedgehog.txt hedgehog_plan.txt hedgehog.png --cell 40 --columns 10 --ground 29
 
-# 4 check
+# 4 the legs for walking (names of the standing drawings: stand_s stand_se stand_e stand_ne stand_n). First a guess, then look at walk.png and walk.gif, mend hedgehog_legs.txt, walk again
+$PY $SKILL/scripts/pet_walk.py legs hedgehog.txt --out hedgehog_legs.txt
+$PY $SKILL/scripts/pet_walk.py walk hedgehog.txt hedgehog_legs.txt --out hedgehog_all.txt --plan walk_plan.txt --look walk
+cat walk_plan.txt hedgehog_plan.txt > all_plan.txt
+$PY $SKILL/scripts/pet_sheet.py pack hedgehog_all.txt all_plan.txt hedgehog.png --cell 40 --columns 10 --ground 29
+
+# 5 check
 $PY $SKILL/scripts/check_pet_sheet.py hedgehog.png --cell 40 --loops 0-7,8-15,16-23,24-31,32-39
 ```
 
@@ -101,8 +107,10 @@ $PY $SKILL/scripts/check_pet_sheet.py hedgehog.png --cell 40 --loops 0-7,8-15,16
 
 - **Letters** are worth it: a face is mended in a minute, and one sees in a diff what was changed. A new coat is the same letters with other tones, free.
 - **Faces** need the most work by hand. Where eye, nose and outline touch, put a pixel of fur between them.
-- **Walking** is not ordered as pictures: eight painted steps never have the same body. Take the standing drawing of each direction, cut the legs off, set small legs (about 2 px wide, with their own foot colour) anew for 8 steps; the body stays the same drawing and only moves by whole pixels. The skill has no ready tool for this, because it needs a table for each view: where each leg begins and what is cut away. Left directions are the mirrored right ones.
-- **Not everybody walks.** A rabbit hops with whole painted drawings. Ducklings and penguins rock from side to side on two feet.
+- **Walking** is not ordered as pictures: eight painted steps never have the same body. `pet_walk.py` takes the standing drawing of each direction, cuts the legs off and sets small ones anew for 8 steps; the body stays the same drawing and only moves by whole pixels. Costs no picture. Left directions are the mirrored right ones. Try it without a pet of your own: `$SKILL/samples/pup.txt`, a plain practice pup.
+- **Its guess is a beginning, not the end.** In `walk.png` yellow is cut away, red are the legs on our side (or the left one), blue the far ones (or the right one). Every leg box must lie on a painted leg and begin inside the body; mend the numbers in `hedgehog_legs.txt`. Clear short legs are mostly found at once. **A tail that lies on the ground is taken for a leg**, and legs that hide behind each other are missed: there you have to set the numbers yourself. "LOOK" in the output names legs that hang in the air and pieces left over.
+- **Feet slide** when game and drawing do not agree: move the pet by as many pixels for each drawing as the tool prints at the end (`step`).
+- **Not everybody walks.** A rabbit hops with whole painted drawings. Ducklings and penguins rock from side to side on two feet: `pet_walk.py legs … --two`.
 - **Running** from the side: the six painted phases of the gallop, as they are.
 
 ---
@@ -166,6 +174,7 @@ The drawings *between* standing, sitting and lying are what makes a pet look ali
 | other colours from sheet to sheet | every answer has its own tones | `letters` with all folders together |
 | a leg is missing, a hoof sticks to the chest | the painter hid it | mend it in the letters, or lift the leg of a standing drawing |
 | ears or leaves flicker when it walks | cut off by the upper edge of the field | room above before you start; `up` smaller |
+| a leg hangs in the air, or a stump stays beside it when it walks | a wrong number in the legs file | `from` higher up in the body; widen `cut` |
 | the leap slides over the ground | the drawing was not lifted | `up=1`, `up=3`, `up=2` |
 | it freezes in the air | the same drawing three or four times | another height or another ear in each |
 | it turns round for a moment | a pose painted to the left between poses to the right | `flip` |

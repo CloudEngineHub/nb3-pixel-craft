@@ -119,7 +119,7 @@ Then look yourself: once at real size, once at 3x, once in the scene. When you h
 | Path | Holds |
 | --- | --- |
 | `references/` | the four guides of the table above; read the one you need |
-| `scripts/` | `preflight starter_prop prop_tool check_sprite starter_animal pet_sheet check_pet_sheet toapis_nb3` |
+| `scripts/` | `preflight starter_prop prop_tool check_sprite starter_animal pet_sheet pet_walk check_pet_sheet toapis_nb3` |
 | `kit/` | the parts for the 3D, the pixel stage, the cutting. The same files as in `nb3-pixel-scene-craft`, so a prop made here fits into its scenes |
 | `samples/` | what the commands above need, and pictures made with this skill |
 | `tests/` | `python3 -m unittest discover -s SKILL/tests` |

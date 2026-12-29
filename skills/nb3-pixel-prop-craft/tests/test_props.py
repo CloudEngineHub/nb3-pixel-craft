@@ -108,6 +108,34 @@ class Props(unittest.TestCase):
         code, out = run('pet_sheet.py', 'pack', self.at('duck.txt'), self.at('plan.txt'), self.at('no.png'), '--cell', 48, '--ground', 40)
         self.assertNotEqual(code, 0); self.assertIn('does not fit', out); self.assertFalse(os.path.exists(self.at('no.png')))
 
+    def test_the_practice_pup_learns_to_walk(self):
+        """legs are found, eight steps for five directions, the body never changes, and the sheet passes its own check"""
+        code, out = run('pet_walk.py', 'legs', SAMPLE('pup.txt'), '--out', self.at('legs.txt'))
+        self.assertEqual(code, 0, out); self.assertNotIn('NOT every leg', out)
+        code, out = run('pet_walk.py', 'walk', SAMPLE('pup.txt'), self.at('legs.txt'), '--out', self.at('all.txt'), '--plan', self.at('plan.txt'), '--look', self.at('look'))
+        self.assertEqual(code, 0, out); self.assertNotIn('LOOK', out); self.assertTrue(os.path.exists(self.at('look.png')))
+        with Image.open(self.at('look.gif')) as g:
+            self.assertEqual(g.n_frames, 8)
+        code, out = run('pet_sheet.py', 'pack', self.at('all.txt'), self.at('plan.txt'), self.at('pup.png'))
+        self.assertEqual(code, 0, out)
+        S = read(self.at('pup.png')); self.hard(S); self.assertEqual(S.shape, (160, 400, 4))
+        side = [S[40 + 40 * ((16 + s) // 10 - 1):, (16 + s) % 10 * 40:][:40, :40] for s in range(8)]
+        for s, d in zip(side, (0, 1, 1, 0, 0, 1, 1, 0)):                    # head and back: the same drawing, a row lower at the most
+            self.assertTrue((s[5 + d:20 + d] == side[0][5:20]).all())
+        self.assertEqual(len({s.tobytes() for s in side}), 8)
+        code, out = run('check_pet_sheet.py', self.at('pup.png'), '--cell', 40, '--loops', '0-7,8-15,16-23,24-31,32-39')
+        self.assertEqual(code, 0, out); self.assertNotIn('WARN', out)
+        # walking again replaces the first walk; a leg that hangs in the air, and a file nobody can read, are said
+        code, out = run('pet_walk.py', 'walk', self.at('all.txt'), self.at('legs.txt'), '--out', self.at('again.txt'))
+        self.assertEqual(Path(self.at('again.txt')).read_bytes(), Path(self.at('all.txt')).read_bytes())
+        text = Path(self.at('legs.txt')).read_text()
+        Path(self.at('bad.txt')).write_text(text.replace('from=19 to=24', 'from=23 to=24', 1))
+        code, out = run('pet_walk.py', 'walk', SAMPLE('pup.txt'), self.at('bad.txt'), '--out', self.at('no.txt'))
+        self.assertEqual(code, 1); self.assertIn('hangs in the air', out)
+        Path(self.at('bad.txt')).write_text(text.replace('wide=2', 'wide=two', 1))
+        code, out = run('pet_walk.py', 'walk', SAMPLE('pup.txt'), self.at('bad.txt'), '--out', self.at('no.txt'))
+        self.assertNotEqual(code, 0); self.assertIn('cannot be read', out); self.assertNotIn('Traceback', out)
+
     def test_a_pet_sheet_is_checked(self):
         """a loop of four small bodies: good, then with each fault the check is made for"""
         line, coat = (66, 30, 44, 255), (212, 146, 88, 255)
