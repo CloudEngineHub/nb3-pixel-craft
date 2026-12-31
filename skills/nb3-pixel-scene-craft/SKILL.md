@@ -55,7 +55,8 @@ If one of them is not installed, say so and go on with what is described here.
 6. **Only own or licensed pictures go to the image model**, never one of another game, not even "only for the style". Its shapes creep in, and it is not yours.
 7. **Pictures cost money.** Say how many and what they cost, and wait for a yes. One order at a time, one retry after 15 seconds on error 503, none on 429. The key stays in a file outside of the project and is never printed.
 8. **No people, no interface, no readable text** in the picture of a place.
-9. **Compare at 3x with a finished piece** of the same game before you show anything, and say yourself what is weak.
+9. **Good from far and good from near.** The bar is a finished game in which both hold, such as Witchbrook or Habbo. Before you show anything, look at the whole, at one phone screen, and at every tile at 4x beside your best piece, and say yourself what is weak. Pretty from far and muddy from near is not finished.
+10. **One kind of thing, one standard:** one master hedge, bench, paving, shadow, with size, angle, size of the parts and colour values written down. Everything else of that kind is made after it and compared in one row. → `references/painted-windows.md` 0
 
 ## Road 1 in short
 
@@ -96,6 +97,7 @@ Ground stays neutral grey (R − B at most 18), trees are left out of the model 
 
 ![a corner laid back to flat colours, and finished](samples/game/flat_to_final.webp)
 
+0. **Read section 0 of `painted-windows.md` first:** the bar, and one standard for each kind of thing.
 1. **Three sketches**, one is chosen. **Bare greybox** at true scale, no furniture in it.
 2. **Space** as plain blocks: size of the whole, groups, calm middle, ways, seats somebody would choose. Walk map before beauty.
 3. **Ground** back to one flat colour per material, then painted in waves of windows. A window is always 384 x 216 art pixels, 7 times enlarged; each sees its finished neighbour.

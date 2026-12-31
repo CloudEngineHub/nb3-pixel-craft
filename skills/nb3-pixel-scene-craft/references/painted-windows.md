@@ -10,9 +10,43 @@ Proven on one place so far: a glasshouse library of two floors with a garden, 16
 
 **Take it when** there is an image model at hand and the place shall look rich when somebody zooms in. **Do not take it when** nothing may be paid, or when morning, sunset and night must be three real lights: that is Road 1.
 
-Contents: 1 Order of work · 2 Space · 3 The pictures you send · 4 Ground in waves · 5 Things · 6 Small things · 7 Taking it over · 8 Rules of drawing · 9 In front, behind, seats, night · 10 Last look · 11 What went wrong and why · 12 Money
+Contents: 0 The bar, and one standard for each kind of thing · 1 Order of work · 2 Space · 3 The pictures you send · 4 Ground in waves · 5 Things · 6 Small things · 7 Taking it over · 8 Rules of drawing · 9 In front, behind, seats, night · 10 Last look · 11 What went wrong and why · 12 Money
 
 `W` below stands for `python3 SKILL/scripts/window_tools.py`.
+
+---
+
+## 0. The bar, and one standard for each kind of thing
+
+**The bar: good from far AND good from near, everywhere.** Measure yourself against finished games in which both hold, for example Witchbrook and Habbo: from far the place is one picture, from near every small thing is drawn with care and belongs to the same world. A place that is lovely as a whole and muddy, stuck together or mixed in style at 4x is **not finished**, however good the overview looks. (Look at such games and measure them; their pictures are not sent to the painter.)
+
+Three looks before anything is shown. One "no" is enough to go back:
+
+| Look | Ask |
+| --- | --- |
+| **Far**, the whole place | Does it read as one place? Does one thing jump out by its style? |
+| **Play size**, one phone screen | Do neighbours look like the work of one hand? |
+| **Near**, every tile at 4x | Is every leaf, slat and stone clear? Would this piece stand beside the best one you have? |
+
+Judge with the eye first. A number (sharpness, lone squares) can pass while the thing is ugly.
+
+**One kind of thing, one standard.** Every window is a new painting, and the painter invents its hedge anew each time. We found four hedges, four clipped bushes, three pavings and two bench angles in one park, each fine alone. So:
+
+1. **List the kinds** in the place before the first order: hedge, bench, paving, edging, wall, shadow, rose, wood.
+2. **One master piece for each**, chosen by the owner of the game from pieces side by side at 4x.
+3. **Write its card:** height and width, angle, size of the smallest part counted in squares ("leaves 2 to 3 squares"), its tones as colour values from dark to light, its outline, its shadow.
+4. **No order without a card** for every kind in the window. The master stands in the window or on picture 2, *and* the card stands in the words. A neighbour in the window alone is not enough: the painter took over the greens and still made the leaves twice as large.
+5. **After every picture put all pieces of that kind in one row** at 4x. Whoever can tell which is the new one has found a fault.
+
+**Five more rules, paid for with repeats:**
+
+- **The input is flat, never a soft sketch.** A blurred draft comes back as a sharpened blur.
+- **For plants the flat patch is an empty place, not a drawing.** Uneven edges, big uneven patches, and say so. Ruled edges come back as a green wall, one dot for each blossom as a string of pearls.
+- **Everything with straight edges is measured before it is shown:** long edges fall 1 for every 2 sideways, on both axes.
+- **A program never touches the look of a thing.** No drawing, mirroring, recolouring or smoothing. A weak piece is painted again in its place. And nothing is added that was not in the design somebody said yes to.
+- **When something is taken away, look at what it was hiding.** A bed behind an old hedge ended in a straight cut.
+
+(The bar and the angle rule are settled. The cards are new: one place is being worked over with them now.)
 
 ---
 
@@ -27,7 +61,7 @@ Contents: 1 Order of work · 2 Space · 3 The pictures you send · 4 Ground in w
 | 5 | **Things of their own** at exact size | a person stands beside each of them |
 | 6 | **Small things**, painted in the finished scene | each can be named at 3x |
 | 7 | **Light, depth, seats, night**, a page to walk about in | a person sat on every seat |
-| 8 | **Last look**, tile by tile at 4x | section 10 has no finding left |
+| 8 | **Last look**, far, at play size and tile by tile at 4x | sections 0 and 10 have no finding left |
 
 Show steps 1, 3, the first finished corner of step 4, and 8. In between go on by yourself.
 
@@ -142,7 +176,7 @@ The mask is white where something may change, as large as the scene. Outside not
 | **Line between two things** | belongs to the one in front |
 | **Tones** | three or four per material, joints one tone darker |
 | **Large faces** | never empty and never full: long boards, few joints, one knot |
-| **Objects are never drawn by a program.** | A program makes blocks, masks, depth, tones and shadows |
+| **Objects are never drawn by a program.** | A program makes blocks, masks, depth and the light of the whole picture; it does not mirror, recolour or smooth a thing |
 | **Numbers** | `back` prints them. Squares with two colours: up to 6 % good, above 20 % paint again. Lone squares: up to 8 % good, flowers up to 12 % |
 
 ---
@@ -189,6 +223,8 @@ The first three are the ones the maker overlooks and the owner sees at once.
 | Chairs nobody could sit on | only reachability was tested | seat rules, a person on every seat |
 | Arbour larger than the trees | the order asked for "the whole roof" | size against neighbours, structure first |
 | Flowers like stickers | cut and laid down | beds planted in the scene |
+| The same hedge in four styles | every window invented its own | one standard for each kind, section 0 |
+| Good from far, blurred again from near | a soft sketch was sent to be "painted clearly" | flat input only |
 
 ---
 
