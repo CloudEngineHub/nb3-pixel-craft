@@ -17,7 +17,7 @@ license: Pictures CC0-1.0, code and text MIT. See LICENSE.
 compatibility: Road 1 needs Blender 5.2 and Python 3.12 with numpy, scipy, numba and Pillow; Node 22 and Chrome for tests and films. Roads 2 and 3 need Python and an image model that takes pictures (Nano Banana 3).
 ---
 
-# Pixel scenes (`nb3-pixel-scene-craft`, V7.1)
+# Pixel scenes (`nb3-pixel-scene-craft`, V7.2)
 
 ![Heron Mill, the scene this skill starts you with, in all three lights](samples/heron_mill_day.gif)
 
@@ -29,13 +29,13 @@ This is **Heron Mill**, the starter: built, lit, moved and made walkable by the 
 
 | | **Road 1: living scene** | **Road 2: painted master** (V6.2, complete) | **Road 3: painted windows** (new) |
 | --- | --- | --- | --- |
-| Result | three times of day, movement, walkable, depth for every pixel | one flat picture in one light | looks painted by hand from far and near; walkable, seats, depth; day, and a graded night |
+| Result | three times of day, movement, walkable, depth for every pixel | one flat picture in one light | looks painted by hand from far and near; walkable, seats, depth; morning, and sunset and night made from it |
 | Made by | 3D in code, rendered with one sample per game pixel; finished sprites stood into it | the image model, tile by tile (Domino Reforge), over a grey model or a flat layout | a bare greybox for size; ground painted in waves of windows; every thing that hides people on its own; small things painted in place |
 | Take it for | places that must live: light, water, wind; no image model at hand | one room or key picture; there is no 3D; one thing in a finished picture has to change | a place full of things that people look at from near: library, shop, home, garden |
-| Cost | computer time. Paid pictures only for objects of your own, if you want any (2 to 3 US cents each) | 9 pictures for 640 x 360, 42 for 1280 x 720, plus repairs | about 40 to 85 pictures, US$1 to 2, for a house with a garden |
+| Cost | computer time. Paid pictures only for objects of your own, if you want any (2 to 3 US cents each) | 9 pictures for 640 x 360, 42 for 1280 x 720, plus repairs | about 85 pictures, US$2, for a house with a garden; 95 to 150, US$2.40 to 3.80, for a large park |
 | Read | `references/living-scene.md` | `references/painted-master.md` | `references/painted-windows.md` |
 
-When nobody said which: Road 3 if there is an image model and the place shall look rich from near, else Road 1. Road 1 is proven on several places, Road 3 on one so far: say so. Do not mix Road 2 with the others in one picture. A painted tile has one light baked in, and every repaint moves something.
+When nobody said which: Road 3 if there is an image model and the place shall look rich from near, else Road 1. Road 1 is proven on several places, Road 3 on two so far: say so. Do not mix Road 2 with the others in one picture. A painted tile has one light baked in, and every repaint moves something.
 
 **Another skill is the right one** for
 - a single prop, plant or small animal: `nb3-pixel-prop-craft`
@@ -97,15 +97,16 @@ Ground stays neutral grey (R − B at most 18), trees are left out of the model 
 
 ![a corner laid back to flat colours, and finished](samples/game/flat_to_final.webp)
 
-0. **Read section 0 of `painted-windows.md` first:** the bar, and one standard for each kind of thing.
-1. **Three sketches**, one is chosen. **Bare greybox** at true scale, no furniture in it.
-2. **Space** as plain blocks: size of the whole, groups, calm middle, ways, seats somebody would choose. Walk map before beauty.
-3. **Ground** back to one flat colour per material, then painted in waves of windows. A window is always 384 x 216 art pixels, 7 times enlarged; each sees its finished neighbour.
-4. **Things of their own** from measuring blocks on magenta: the block gives size and place, the words give the design.
-5. **Small things** inside the finished scene: few, large, mixed, with a little story.
-6. **Every picture you send**, the example too, has pixels of the same size. `window_tools.py grid` before and after every order: what is not on your grid is not used.
-7. **Take over** with `window_tools.py take`; it warns when something was cut.
-8. **Person on every seat, person beside every thing**, night, then the last look: tile by tile at 4x, with the list in `painted-windows.md` 10.
+Read sections 0 and 1 of `painted-windows.md` first. Eight steps; after each of the first five the owner says yes.
+
+1. **Story:** three to choose from, in words. No picture yet.
+2. **Grey version one can walk in:** bare blocks at true scale, ways two people wide, seats somebody would choose. Walk before beauty.
+3. **Standards:** one master piece and a card for every kind of thing that comes back (hedge, bench, paving, tree), 2 to 3 pictures.
+4. **Design** of the whole place, three pictures, one is chosen. Nothing is added later that was not in it.
+5. **One corner to the very end:** ground, things, small things, in front and behind, night, one animal, in the game, on a real phone.
+6. **The rest, area by area.** Ground in waves of windows, 384 x 216 art pixels each, 7 times enlarged; things from measuring blocks on magenta; small things inside the finished scene. Every picture passes the gate: `window_tools.py grid`, beside its master, angle, beside a person, no cut edge.
+7. **Light and life:** `scene_tools.py light` for sunset and night, `audit` for who is hidden badly, then water, wind, animals.
+8. **Last look** far, at play size and tile by tile at 4x, with a person on every seat; then into the game, closed until somebody opens it.
 
 ## Checks before you show it
 
@@ -136,13 +137,13 @@ Then look yourself, region by region, at 3x.
 | --- | --- |
 | `kit/` | the scene kit, copied into every project as `_kit`: parts, pixel stage, water, library of 30 things, the page |
 | `starter_scene/` | Heron Mill, the small finished scene |
-| `scripts/` | `new_project check_scene` (Road 1) · `maps_from_passes domino_v52 atomic_domino domino_tile_tools audit_map_completeness patch_1to1 asset_extractor_v2 qa_scene_audit water_25d_utils threejs_7pass_template` (Road 2) · `window_tools` (Road 3: `card grid back take beside`) · `toapis_nb3` (orders pictures, all) |
-| `tests/` | `python3 -m unittest discover -s SKILL/tests` for the tile and window tools |
+| `scripts/` | `new_project check_scene` (Road 1) · `maps_from_passes domino_v52 atomic_domino domino_tile_tools audit_map_completeness patch_1to1 asset_extractor_v2 qa_scene_audit water_25d_utils threejs_7pass_template` (Road 2) · `window_tools` (Road 3, painting: `card grid back take beside`) · `scene_tools` (Road 3, afterwards: `audit` who is hidden badly, `light` sunset and night) · `toapis_nb3` (orders pictures, all) |
+| `tests/` | `python3 -m unittest discover -s SKILL/tests` for the tile, window and scene tools |
 | `samples/` | pictures made with this skill. `samples/game/` shows the author's own game and is not free to use |
 
 ## Known limits
 
 - Three lights are proven outdoors. For an indoor scene at sunset and night plan time for trying.
-- Road 3 is proven on one place. Its night is a graded day, it has no sunset, and there is no ready script for its depth, walk map and page: the guide says how they work.
+- Road 3 is proven on two places. Its sunset and night are the day in other colours with real pools of light, the shadows do not turn. There is no ready script for its depth, walk map and page: the guide says how they work. Its order of eight steps is new and was not yet used from start to end.
 - At most two walkable floors above each other.
 - Big animals (whale, dragon) are described as a method (`movement.md` 9). There is no generator for one.
