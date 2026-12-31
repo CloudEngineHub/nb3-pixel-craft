@@ -6,8 +6,7 @@ description: >-
   birds and lamps, plants in the wind, ground to walk on, things to walk behind, seats. Road 2, painted
   master: Nano Banana 3 paints one flat picture in overlapping tiles over a greybox (Blender, Three.js,
   SketchUp) or a flat layout, and repairs or exchanges single things in a finished map. Road 3, painted
-  windows: a rich place that looks hand-painted from far and near, ground painted window by window,
-  every chair, stair and tree a thing of its own, walkable. Use it whenever
+  windows: a rich place that looks hand-painted from far and near, three lights, walkable. Use it whenever
   somebody wants a new scene, map, street, room, harbour or level background, wants an existing one to
   come alive, get other times of day, become walkable or lose seams and blur, or has a grey model that
   shall become pixel art, even if they only say "make me a new place".
