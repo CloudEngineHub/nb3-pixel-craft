@@ -234,6 +234,7 @@ The mask is white where something may change, as large as the scene. Outside not
 
 - **Movement** (`movement.md`): water glides sideways in its own rows, a fall runs down in its own columns, single petals, a few animals with somewhere to go. Animals follow points on open ground and turn round before things, unless their depth is asked as well. Everything is a function of one clock, so all players see the same.
 - **Then a page to walk in**, before the game (this kit has no ready page for Road 3; how walking, seats and depth work is in `walkable.md`): sit a person on every seat and put all pictures on one sheet, walk 150 random ways, tap like a finger. That found three faults no picture had shown.
+- **When a picture changes a height, the walk map, the depth and the seats change in the same step.** We painted a hall and its terrace level, and the walk map still climbed a metre there: the owner felt steps nobody could see. "Everything can be reached" does not find this. Walk once over every place where two floors meet and write down height and speed on the screen for each picture of the walk: on level ground both stay the same.
 
 ---
 
@@ -282,6 +283,7 @@ The first three are the ones the maker overlooks and the owner sees at once.
 | A railing with narrow and wide fields | every window had its own measure | posts and rings as flat lines, one width |
 | Seats of a boat over its side | the fault stood in our block | look at the blocks at 4x |
 | One jetty half brown, half grey | both halves ordered in one wave, each without the other | the second half after the first, with its boards in the window |
+| Invisible steps under the feet | the picture was made level, the walk map was not | change both together, measure height and speed while walking |
 | Ten faults after "finished" | shown before the whole was looked at | own check after every area |
 
 ---
